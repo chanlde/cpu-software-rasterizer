@@ -1,0 +1,6 @@
+/build/
+/.cache/
+
+# Local IDE/build output and downloaded dependencies.
+.DS_Store
+third_party/glm/
