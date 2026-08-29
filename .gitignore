@@ -1,4 +1,4 @@
-/build/
+/build*/
 /.cache/
 
 # Local IDE/build output and downloaded dependencies.

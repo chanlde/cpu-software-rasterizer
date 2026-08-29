@@ -5,19 +5,16 @@
             "label": "CMake: Configure Debug",
             "type": "shell",
             "command": "cmake",
-            "args": [
-                "-S", "${workspaceFolder}",
-                "-B", "${workspaceFolder}/build",
-                "-G", "Ninja",
-                "-DCMAKE_BUILD_TYPE=Debug"
-            ],
+            "args": ["--preset", "debug"],
+            "options": { "cwd": "${workspaceFolder}" },
             "problemMatcher": []
         },
         {
             "label": "CMake: Build Debug",
             "type": "shell",
             "command": "cmake",
-            "args": ["--build", "${workspaceFolder}/build", "--parallel"],
+            "args": ["--build", "--preset", "debug", "--parallel"],
+            "options": { "cwd": "${workspaceFolder}" },
             "dependsOn": "CMake: Configure Debug",
             "dependsOrder": "sequence",
             "group": {
